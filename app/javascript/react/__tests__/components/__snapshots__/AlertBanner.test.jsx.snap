@@ -2,7 +2,9 @@
 
 exports[`AlertBanner Component should match snapshot with error type 1`] = `
 <div
+  aria-live="assertive"
   class="alert-banner error"
+  role="alert"
 >
   <p
     class="message m-0"
@@ -19,6 +21,7 @@ exports[`AlertBanner Component should match snapshot with error type 1`] = `
     </span>
   </p>
   <button
+    aria-label="Dismiss this message"
     class="close-button"
   >
     X
@@ -28,7 +31,9 @@ exports[`AlertBanner Component should match snapshot with error type 1`] = `
 
 exports[`AlertBanner Component should match snapshot with success type 1`] = `
 <div
+  aria-live="polite"
   class="alert-banner success"
+  role="status"
 >
   <p
     class="message m-0"
@@ -45,6 +50,7 @@ exports[`AlertBanner Component should match snapshot with success type 1`] = `
     </span>
   </p>
   <button
+    aria-label="Dismiss this message"
     class="close-button"
   >
     X
@@ -54,7 +60,9 @@ exports[`AlertBanner Component should match snapshot with success type 1`] = `
 
 exports[`AlertBanner Component should match snapshot with warning type 1`] = `
 <div
+  aria-live="polite"
   class="alert-banner warning"
+  role="status"
 >
   <p
     class="message m-0"
@@ -71,6 +79,7 @@ exports[`AlertBanner Component should match snapshot with warning type 1`] = `
     </span>
   </p>
   <button
+    aria-label="Dismiss this message"
     class="close-button"
   >
     X
