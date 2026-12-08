@@ -12,7 +12,7 @@ module ApplicationCable
     protected
 
     # this checks whether a user is authenticated with devise
-    # rubocop:disable Lint/AssignmentInCondition
+    # rubocop:disable-next Lint/AssignmentInCondition
     def find_verified_user
       if verified_user = env['warden'].user
         verified_user
@@ -20,6 +20,5 @@ module ApplicationCable
         reject_unauthorized_connection
       end
     end
-    # rubocop:enable Lint/AssignmentInCondition
   end
 end

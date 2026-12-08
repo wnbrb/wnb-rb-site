@@ -3,7 +3,7 @@
 source 'https://rubygems.org'
 git_source(:github) { |repo| "https://github.com/#{repo}.git" }
 
-ruby '~> 3.3.4'
+ruby '~> 3.4.13'
 
 gem 'devise', '~>5.0.4'
 
@@ -71,7 +71,7 @@ group :development do
   gem 'listen', '~> 3.3'
   gem 'prettier', '~> 2.0'
   gem 'rack-mini-profiler', '~> 4.0'
-  gem 'rubocop', '~> 1.60.1'
+  gem 'rubocop', '~> 1.93'
   gem 'web-console', '~> 4.2', '>= 4.2.1'
 end
 
