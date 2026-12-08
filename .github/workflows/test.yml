@@ -30,6 +30,11 @@ jobs:
           bundler-cache: true
       - name: Install Bundler
         run: gem install bundler:2.5.18
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "yarn"
       - name: Run yarn commands
         run: |
           yarn install
