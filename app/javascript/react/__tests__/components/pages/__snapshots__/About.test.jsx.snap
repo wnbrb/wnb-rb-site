@@ -1,0 +1,234 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`About Component matches snapshot 1`] = `
+<div
+  class="mock-shared-layout"
+>
+  <div
+    class="about-page"
+  >
+    <section
+      class="about-hero"
+    >
+      <div
+        class="about-hero-inner"
+      >
+        <h1>
+          About WNB.rb
+        </h1>
+        <p
+          class="about-tagline"
+        >
+          A community by and for women and non-binary Rubyists
+        </p>
+      </div>
+    </section>
+    <section
+      class="about-band about-band-lavender"
+    >
+      <div
+        class="about-inner"
+      >
+        <h2
+          class="about-heading"
+        >
+          It started with a DM
+        </h2>
+        <div
+          class="about-story-grid"
+        >
+          <div
+            class="about-story-text"
+          >
+            <p
+              class="about-pullquote"
+            >
+              In 2021, Jemma Issroff sent Emily Samp a Twitter DM.
+            </p>
+            <div
+              class="about-copy"
+            >
+              <div
+                class="mock-our-story"
+              />
+            </div>
+          </div>
+          <div
+            class="about-portraits"
+          >
+            <figure
+              class="about-portrait"
+            >
+              <img
+                alt="Jemma Issroff"
+                src="test-file-stub"
+              />
+              <figcaption>
+                Jemma Issroff
+              </figcaption>
+            </figure>
+            <figure
+              class="about-portrait"
+            >
+              <img
+                alt="Emily Samp"
+                src="test-file-stub"
+              />
+              <figcaption>
+                Emily Samp
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section
+      class="about-band about-band-white"
+    >
+      <div
+        class="about-inner about-two-col"
+      >
+        <div>
+          <h2
+            class="about-heading"
+          >
+            Community-led, always
+          </h2>
+          <div
+            class="about-copy"
+          >
+            <div
+              class="mock-community-led"
+            />
+          </div>
+        </div>
+        <figure
+          class="about-figure"
+        >
+          <img
+            alt="WNB.rb members together at a meetup"
+            src="test-file-stub"
+          />
+        </figure>
+      </div>
+    </section>
+    <section
+      class="about-band about-band-navy"
+    >
+      <div
+        class="about-inner"
+      >
+        <h2
+          class="about-heading"
+        >
+          Building for the long term
+        </h2>
+        <div
+          class="about-copy"
+        >
+          <div
+            class="mock-building-long-term"
+          />
+        </div>
+        <dl
+          class="about-stats"
+        >
+          <div
+            class="about-stat"
+          >
+            <dt>
+              2021
+            </dt>
+            <dd>
+              Started as a meetup
+            </dd>
+          </div>
+          <div
+            class="about-stat"
+          >
+            <dt>
+              2025
+            </dt>
+            <dd>
+              Became a nonprofit
+            </dd>
+          </div>
+          <div
+            class="about-stat"
+          >
+            <dt>
+              550
+            </dt>
+            <dd>
+              Members on Discord
+            </dd>
+          </div>
+          <div
+            class="about-stat"
+          >
+            <dt>
+              15
+            </dt>
+            <dd>
+              Leadership team
+            </dd>
+          </div>
+        </dl>
+        <div
+          class="about-copy about-after-stats"
+        >
+          <div
+            class="mock-beyond-numbers"
+          />
+        </div>
+      </div>
+    </section>
+    <section
+      class="about-band about-band-yellow about-cta"
+    >
+      <div
+        class="about-inner about-two-col"
+      >
+        <div>
+          <h2
+            class="about-heading"
+          >
+            Come be part of it
+          </h2>
+          <div
+            class="about-copy"
+          >
+            <div
+              class="mock-come-be-part"
+            />
+          </div>
+          <div
+            class="about-cta-links"
+          >
+            <a
+              class="about-cta-button primary"
+              href="/join-us"
+            >
+              Join WNB.rb
+            </a>
+            <a
+              class="about-cta-button secondary"
+              href="/community"
+            >
+              Explore our community
+            </a>
+          </div>
+        </div>
+        <figure
+          class="about-figure"
+        >
+          <img
+            alt="WNB.rb community members"
+            src="test-file-stub"
+          />
+        </figure>
+      </div>
+    </section>
+  </div>
+</div>
+`;

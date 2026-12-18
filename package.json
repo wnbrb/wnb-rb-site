@@ -129,7 +129,10 @@
         "testEnvironment": "jsdom",
         "setupFilesAfterEnv": ["<rootDir>/jest.setup.js"],
         "moduleNameMapper": {
-            "\\.(css|scss|sass)$": "identity-obj-proxy"
+            "\\.(css|scss|sass)$": "identity-obj-proxy",
+            "stylesheets/.*$": "identity-obj-proxy",
+            "^images/(.*)$": "<rootDir>/app/javascript/react/__mocks__/fileMock.js",
+            "\\.(png|jpe?g|gif|svg|webp)$": "<rootDir>/app/javascript/react/__mocks__/fileMock.js"
         },
         "snapshotSerializers": ["@emotion/jest/serializer"]
     },
