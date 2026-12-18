@@ -1,0 +1,345 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`SponsorUs Component matches snapshot 1`] = `
+<div
+  class="mock-shared-layout"
+>
+  <div
+    class="title"
+  >
+    <h1
+      class="font-syne"
+    >
+      Sponsor us
+    </h1>
+    <p>
+      By supporting WNB.rb, you're investing in a global community where women and non-binary people thrive in the Ruby ecosystem. Your sponsorship helps us host meetups, run mentorship programs, and create safe, empowering spaces for learning and growth. Together, we're shaping a more inclusive future in tech.
+    </p>
+  </div>
+  <section
+    class="tiers container mx-auto py-12 px-4 grid grid-cols-1 md:grid-cols-3 gap-8 max-w-4l"
+  >
+    <div
+      class="opal border p-6 rounded-2xl shadow hover:shadow-lg transition h-full"
+    >
+      <h2
+        class="text-3xl md:text-2xl sm:text-2xl lg:w-[60%] font-bold mb-4 font-besley mx-auto"
+      >
+        Opal Sponsorship
+      </h2>
+      <p
+        class="mb-4 font-noto"
+      >
+        Help WNB.rb pay for web hosting and other administrative expenses.
+      </p>
+      <div
+        class="flex flex-col mb-4"
+      >
+        <span
+          class="text-3xl font-bold font-besley"
+        >
+          $1,000
+        </span>
+         
+        <span
+          class=" text-base"
+        >
+          per year
+        </span>
+      </div>
+      <button
+        class="button font-bold mx-auto w-[8rem] primary false"
+      >
+        Subscribe
+      </button>
+      <ul
+        class="mt-6 text-sm flex font-noto"
+      >
+        <li
+          class="flex gap-2 items-start"
+        >
+          <svg
+            class="lucide lucide-check text-black mt-1"
+            fill="none"
+            height="20"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="20"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M20 6 9 17l-5-5"
+            />
+          </svg>
+          <span>
+            Feature your company's logo on the WNB.rb website
+          </span>
+        </li>
+      </ul>
+    </div>
+    <div
+      class="sapphire border p-6 rounded-2xl shadow hover:shadow-lg transition h-full"
+    >
+      <div
+        class="most-popular-banner  text-black font-semibold mx-auto rounded"
+      >
+        Most popular
+      </div>
+      <h2
+        class="text-3xl md:text-2xl sm:text-2xl font-bold mb-4 font-besley"
+      >
+        Sapphire Sponsorship
+      </h2>
+      <p
+        class="mb-4 font-noto"
+      >
+        Support community organization like our meetup & book club.
+      </p>
+      <div
+        class="flex flex-col mb-4"
+      >
+        <span
+          class="text-3xl font-bold font-besley"
+        >
+          $2,500
+        </span>
+        <span
+          class="text-base"
+        >
+          per year
+        </span>
+      </div>
+      <button
+        class="button font-bold mx-auto w-[8rem] primary false"
+      >
+        Subscribe
+      </button>
+      <ul
+        class="mt-6 text-sm space-y-2 font-noto"
+      >
+        <li
+          class="flex gap-2 items-start"
+        >
+          <svg
+            class="lucide lucide-check text-black mt-1"
+            fill="none"
+            height="20"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="20"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M20 6 9 17l-5-5"
+            />
+          </svg>
+          <span>
+            Feature your company's logo on the WNB.rb website
+          </span>
+        </li>
+        <li
+          class="flex gap-2 items-start"
+        >
+          <svg
+            class="lucide lucide-check text-black mt-1"
+            fill="none"
+            height="20"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="20"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M20 6 9 17l-5-5"
+            />
+          </svg>
+          <span>
+            Post unlimited jobs on our regional job channels
+          </span>
+        </li>
+      </ul>
+    </div>
+    <div
+      class="emerald border p-6 rounded-2xl shadow hover:shadow-lg transition h-full"
+    >
+      <h2
+        class="text-3xl md:text-2xl sm:text-2xl font-bold mb-4 font-besley"
+      >
+        Emerald Sponsorship
+      </h2>
+      <p
+        class="mb-4 font-noto"
+      >
+        Help send WNB.rb members to Ruby conferences globally.
+      </p>
+      <div
+        class="flex flex-col mb-4"
+      >
+        <span
+          class="text-3xl font-bold font-besley"
+        >
+          $5,000
+        </span>
+        <span
+          class="text-base"
+        >
+          per year
+        </span>
+      </div>
+      <button
+        class="button font-bold mx-auto w-[8rem] primary false"
+      >
+        Subscribe
+      </button>
+      <ul
+        class="mt-6 text-sm space-y-2 font-noto"
+      >
+        <li
+          class="flex gap-2 items-start"
+        >
+          <svg
+            class="lucide lucide-check text-black mt-1"
+            fill="none"
+            height="20"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="20"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M20 6 9 17l-5-5"
+            />
+          </svg>
+          <span>
+            Feature your company's logo on the WNB.rb website
+          </span>
+        </li>
+        <li
+          class="flex gap-2 items-start"
+        >
+          <svg
+            class="lucide lucide-check text-black mt-1"
+            fill="none"
+            height="20"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="20"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M20 6 9 17l-5-5"
+            />
+          </svg>
+          <span>
+            Post unlimited jobs on our regional job channels
+          </span>
+        </li>
+        <li
+          class="flex gap-2 items-start"
+        >
+          <svg
+            class="lucide lucide-check text-black mt-1"
+            fill="none"
+            height="20"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="20"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M20 6 9 17l-5-5"
+            />
+          </svg>
+          <span>
+            Make announcements at our monthly meetup
+          </span>
+        </li>
+      </ul>
+    </div>
+  </section>
+  <section
+    class="bg-wnbrb-pink-light"
+  >
+    <div
+      class="container  mx-auto flex flex-col md:flex-col md:items-center lg:items-baseline lg:flex-row gap-8  py-[4rem]  lg:px-8 xl:px-12"
+    >
+      <div
+        class="card p-10 w-100 md:w-1/2 flex-1 flex flex-col h-full"
+      >
+        <img
+          alt="Wnbrb community members"
+          class="card-img"
+          src="test-file-stub"
+        />
+        <h2
+          class="text-3xl text-center font-syne font-bold text-wnbrb-blue-navy"
+        >
+          Hire from WNB.rb
+        </h2>
+        <p
+          class="mb-2 text-wnbrb-blue-navy text-center sm:w-[95%]"
+        >
+          Even if you aren't a sponsor, you can hire from our community. Send us an email and we'll share your job on our regional job channels.
+        </p>
+        <a
+          href="mailto:exec@wnb-rb.dev"
+        >
+          <button
+            class="button max-w-[8rem] lg:mt-[32px]  primary false"
+          >
+            Post a job
+          </button>
+        </a>
+      </div>
+      <div
+        class="card p-10 w-100 md:w-1/2 flex-1 flex flex-col h-full"
+      >
+        <img
+          alt="WNBrb community members"
+          class="card-img"
+          src="test-file-stub"
+        />
+        <h2
+          class="text-3xl text-center font-syne font-bold mb-2 text-wnbrb-blue-navy"
+        >
+          Make a donation
+        </h2>
+        <p
+          class="mb-2 grow text-center w-[83%] text-wnbrb-blue-navy"
+        >
+          Not ready to sponsor WNB.rb? That's okay! We'd still greatly appreciate a donation of any amount. All the money we earn goes back into the community.
+        </p>
+        <a
+          href="https://buy.stripe.com/aEU3cS3SF9wS0ScdR5"
+          rel="noopener noreferrer"
+          target="_blank"
+        >
+          <button
+            class="button max-w-[8rem]  primary false"
+          >
+            Donate
+          </button>
+        </a>
+      </div>
+    </div>
+  </section>
+</div>
+`;

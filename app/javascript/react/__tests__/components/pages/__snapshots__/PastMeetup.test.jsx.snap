@@ -1,0 +1,78 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`PastMeetup Component matches snapshot after loading 1`] = `
+<div
+  class="mock-shared-layout"
+>
+  <div
+    class="video-section"
+  >
+    <div
+      class="video-container"
+    >
+      <div
+        class="video-card-container flex flex-wrap justify-center aspect-w-16 aspect-h-9"
+      >
+        <iframe
+          src="https://example.com/video"
+          title="Panel Meetup"
+        />
+        ;
+      </div>
+    </div>
+  </div>
+  <img
+    alt="line"
+    class="wavy"
+    src="test-file-stub"
+  />
+  <div
+    class="speaker-section w-full rounded  p-10  overflow-hidden"
+  >
+    <h3
+      class="text-2xl font-bold mx-2 my-2 font-syne"
+    >
+      Panel Meetup
+    </h3>
+    <div
+      class="mock-speakers-list"
+    />
+    <p
+      class="font-noto text-sm m-2 pt-4"
+    >
+      A great panel discussion.
+    </p>
+  </div>
+  <div
+    class="flex flex-col items-center text-wnbrb-blue-navy"
+  >
+    <div
+      class="abt-speaker container max-w-[77rem] flex flex-col"
+    >
+      <div
+        class="inline-flex items-center gap-2 align-center mb-5"
+      >
+        <i
+          class="bi bi-mic text-lg text-red-400"
+        />
+        <h4
+          class="text-xl font-syne font-bold text-gray md:text-2xl"
+        >
+          About the speakers
+        </h4>
+      </div>
+      <div
+        class="flex flex-wrap items-center gap-5"
+      >
+        <div>
+          <div
+            class="font-noto text-sm"
+          >
+            Jane is a Rubyist.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
