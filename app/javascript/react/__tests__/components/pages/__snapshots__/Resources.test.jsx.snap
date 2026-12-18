@@ -1,0 +1,127 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Resources Component matches snapshot after loading 1`] = `
+<div
+  class="mock-shared-layout"
+>
+  <div
+    class="resources-page"
+  >
+    <section
+      class="resources-header"
+    >
+      <div>
+        <p
+          class="font-noto text-lg mt-2"
+        >
+          Community-suggested articles, books, podcasts and more.
+        </p>
+      </div>
+      <div>
+        <button
+          class="button suggest-btn primary false"
+        >
+          Suggest a Resource
+        </button>
+      </div>
+    </section>
+    <section
+      class="resources-categories"
+    >
+      <button
+        class="category-btn font-syne active"
+        type="button"
+      >
+        All
+      </button>
+      <button
+        class="category-btn font-syne "
+        type="button"
+      >
+        Articles
+      </button>
+      <button
+        class="category-btn font-syne "
+        type="button"
+      >
+        Books
+      </button>
+      <button
+        class="category-btn font-syne "
+        type="button"
+      >
+        Podcasts
+      </button>
+      <button
+        class="category-btn font-syne "
+        type="button"
+      >
+        Videos
+      </button>
+      <button
+        class="category-btn font-syne "
+        type="button"
+      >
+        Talks
+      </button>
+      <button
+        class="category-btn font-syne "
+        type="button"
+      >
+        Newsletters
+      </button>
+      <button
+        class="category-btn font-syne "
+        type="button"
+      >
+        Tools
+      </button>
+      <button
+        class="category-btn font-syne "
+        type="button"
+      >
+        Projects
+      </button>
+    </section>
+    <section
+      class="resources-list"
+    >
+      <div
+        class="resources-grid"
+      >
+        <div
+          class="card p-10 resource-card"
+        >
+          <div
+            class="resource-category"
+          >
+            article
+          </div>
+          <h3
+            class="font-syne text-xl font-bold"
+          >
+            <a
+              href="https://example.com/article"
+              rel="noopener noreferrer"
+              target="_blank"
+            >
+              Test Article
+            </a>
+          </h3>
+          <p
+            class="font-noto text-base mt-2"
+          >
+            A useful article.
+          </p>
+          <p
+            class="resource-submitted-by font-noto text-sm mt-2"
+          >
+            Suggested by 
+            Jane
+          </p>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+`;

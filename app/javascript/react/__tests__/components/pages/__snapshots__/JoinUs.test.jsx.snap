@@ -1,0 +1,158 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`JoinUs Component matches snapshot 1`] = `
+<div
+  class="mock-shared-layout"
+>
+  <div
+    class="join-us-form-container"
+  >
+    <div
+      class="page-title"
+    >
+      <img
+        alt="Logo"
+        class="new-logo"
+        src="test-file-stub"
+      />
+      <div
+        class="title-container"
+      >
+        <h1
+          alt="Women and Non-Binary Rubyists"
+          class="title-text"
+        >
+          WNB.rb
+        </h1>
+        <p
+          class="mt-8 font-syne text-base font-semibold"
+        >
+          A virtual community for women & non-binary Rubyists.
+        </p>
+      </div>
+    </div>
+    <div
+      class="card p-10 w-full max-w-[50rem] mt-5"
+    >
+      <h1
+        class="join text-black font-syne text-2xl"
+      >
+        Join
+      </h1>
+      <p
+        class="mb-4"
+      >
+        By filling out this form, you are requesting an invite to the WNB.rb Discord server. WNB.rb will only use your email to send you an invite link; your information will never be shared without your consent. For more information see our
+         
+        <a
+          class="whitespace-nowrap font-medium hover:text-wnbrb-blue-navy"
+          href="/code-of-conduct"
+          rel="noopener noreferrer"
+          target="_blank"
+        >
+          code of conduct
+        </a>
+         
+        or learn more
+         
+        <a
+          class="whitespace-nowrap font-medium hover:text-wnbrb-blue-navy"
+          href="/"
+        >
+          about us
+        </a>
+        .
+      </p>
+      <form
+        action="#"
+        aria-busy="false"
+      >
+        <div
+          class="form-group"
+        >
+          <h2
+            class="font-besley text-2xl mb-4"
+          >
+            About You 
+          </h2>
+          <label
+            class="mb-3 font-besley"
+            for="name"
+          >
+            What is your name?
+          </label>
+          <input
+            id="name"
+            name="name"
+            type="text"
+            value=""
+          />
+        </div>
+        <div
+          class="form-group"
+        >
+          <label
+            class="font-besley"
+            for="email"
+          >
+            What is your email?
+          </label>
+          <input
+            id="email"
+            name="email"
+            type="text"
+            value=""
+          />
+        </div>
+        <fieldset
+          role="group"
+        >
+          <legend
+            class="font-besley "
+          >
+            Do you identify as a woman or non-binary person?
+          </legend>
+          <p
+            class="input-description"
+          >
+            We ask that anybody who fills out this form identify as a woman or non-binary person. We recognize that it may be unsafe for members of the queer community to publicly identify with a gender other than the one they were assigned at birth. Anyone who identifies as a woman or non-binary person, publicly or privately, regardless of their name, appearance, or gender presentation, is welcome. For more information, see our
+             
+            <a
+              class="whitespace-nowrap font-medium hover:text-[#2e0880]"
+              href="/code-of-conduct"
+              rel="noopener noreferrer"
+              target="_blank"
+            >
+              code of conduct
+            </a>
+            .
+          </p>
+          <label
+            class="label-checkbox"
+            for="identifyAs"
+          >
+            <input
+              id="identifyAs"
+              name="identifyAs"
+              tabindex="0"
+              type="checkbox"
+              value="false"
+            />
+            Yes
+          </label>
+        </fieldset>
+        <button
+          class="button submit mt-4 mx-auto primary disabled"
+        >
+          <input
+            class="bg-transparent w-full hover:cursor-pointer"
+            disabled=""
+            type="submit"
+            value="Submit"
+          />
+        </button>
+      </form>
+    </div>
+  </div>
+</div>
+`;
