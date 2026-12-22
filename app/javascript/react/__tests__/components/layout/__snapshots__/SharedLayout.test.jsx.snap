@@ -1,0 +1,30 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`SharedLayout Component matches snapshot 1`] = `
+<div
+  class="flex flex-col h-full"
+>
+  <header
+    data-testid="mock-header"
+  >
+    Header
+  </header>
+  <div
+    data-testid="mock-fundraising-banner"
+  >
+    Fundraising
+  </div>
+  <main
+    class="flex-1"
+  >
+    <p>
+      Page content
+    </p>
+  </main>
+  <footer
+    data-testid="mock-footer"
+  >
+    Footer
+  </footer>
+</div>
+`;

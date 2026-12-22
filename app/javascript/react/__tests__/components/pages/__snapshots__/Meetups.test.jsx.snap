@@ -1,0 +1,70 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Meetups Component matches snapshot after loading 1`] = `
+<div>
+  <div
+    class="mock-events-calendar"
+  >
+    Calendar
+  </div>
+  <img
+    alt="horizontal line"
+    class="line-meetup"
+    src="test-file-stub"
+  />
+  <div
+    class="mock-shared-layout"
+  >
+    <div
+      class="meetup-section-container"
+    >
+      <div
+        class="container flex justify-center flex-col mx-auto "
+      >
+        <div
+          class="flex flex-col gap-2 justify-center items-center mx-auto "
+        >
+          <h5
+            class="text-l font-bold text-wnbrb-blue-navy "
+          >
+            Archive
+          </h5>
+          <h1
+            class="font-syne text-3xl font-bold text-wnbrb-blue-navy "
+          >
+            Past Meetups
+          </h1>
+        </div>
+        <div
+          class="archive "
+        >
+          <div
+            class="mock-meetup"
+          >
+            April Meetup
+          </div>
+          <div
+            class="mock-meetup"
+          >
+            March Meetup
+          </div>
+          <div
+            class="mock-meetup"
+          >
+            February Meetup
+          </div>
+        </div>
+        <div
+          class="flex justify-center items-center"
+        >
+          <button
+            class="button see-more primary false"
+          >
+            See More
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;

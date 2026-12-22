@@ -1,0 +1,201 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Footer Component matches snapshot 1`] = `
+<footer>
+  <div
+    class="footer"
+  >
+    <div
+      class="first-div"
+    >
+      <div
+        class="footer-logo"
+      >
+        <img
+          alt="footer-logo"
+          src="test-file-stub"
+        />
+      </div>
+      <div
+        class="btns"
+      >
+        <a
+          aria-label="Email"
+          href="mailto:exec@wnb-rb.dev"
+          rel="noopener noreferrer"
+          target="_blank"
+        >
+          <button
+            class="button  primary mail false"
+          >
+            Want to know more? Send us an email
+          </button>
+        </a>
+        <a
+          href="/join-us"
+        >
+          <button
+            class="button  primary false"
+          >
+            Join WNB.rb
+          </button>
+        </a>
+      </div>
+    </div>
+    <div
+      class="second-div"
+    >
+      <div
+        class="footer-left"
+      >
+        <div
+          class="footer-col"
+        >
+          <p
+            class="footer-col-item footer-col-title font-syne"
+          >
+            Get Involved
+          </p>
+          <a
+            class="footer-col-item"
+            href="/join-us"
+          >
+            Join WNB.rb
+          </a>
+          <a
+            class="footer-col-item"
+            href="/sponsor-us"
+          >
+            Sponsor Us
+          </a>
+          <a
+            class="footer-col-item"
+            href="https://buy.stripe.com/6oE7t874ReRc7gA9AN"
+          >
+            Donate
+          </a>
+        </div>
+        <div
+          class="footer-col"
+        >
+          <p
+            class="footer-col-item footer-col-title font-syne"
+          >
+            Community Guidelines
+          </p>
+          <a
+            class="footer-col-item"
+            href="/code-of-conduct"
+            rel="noopener noreferrer"
+            target="_blank"
+          >
+            Code of Conduct
+          </a>
+          <a
+            class="footer-col-item"
+            href="/discord-guidelines"
+            rel="noopener noreferrer"
+            target="_blank"
+          >
+            Discord Guidelines
+          </a>
+        </div>
+        <div
+          class="footer-col"
+        >
+          <p
+            class="footer-col-item footer-col-title font-syne"
+          >
+            Resources
+          </p>
+          <a
+            class="footer-col-item"
+            href="/meetups"
+          >
+            Meetups
+          </a>
+          <a
+            class="footer-col-item"
+            href="/resources"
+          >
+            Community Resources
+          </a>
+        </div>
+      </div>
+      <div
+        class="footer-right"
+      >
+        <div
+          class="social-links"
+        >
+          <a
+            aria-label="Email"
+            href="mailto:exec@wnb-rb.dev"
+            rel="noopener noreferrer"
+            target="_blank"
+          >
+            <i
+              class="bi bi-envelope-fill"
+            />
+          </a>
+          <a
+            aria-label="Mastodon"
+            href="https://ruby.social/@wnb_rb"
+            rel="noopener noreferrer"
+            target="_blank"
+          >
+            <i
+              class="bi bi-mastodon"
+            />
+          </a>
+          <a
+            aria-label="Github"
+            href="https://github.com/wnbrb"
+            rel="noopener noreferrer"
+            target="_blank"
+          >
+            <i
+              class="bi bi-github"
+            />
+          </a>
+          <a
+            aria-label="LinkedIn"
+            href="https://www.linkedin.com/company/wnb-rb"
+            rel="noopener noreferrer"
+            target="_blank"
+          >
+            <i
+              class="bi bi-linkedin"
+            />
+          </a>
+        </div>
+        <p>
+          <span>
+            Designed by 
+          </span>
+          <a
+            href="https://www.beflagrant.com/"
+            style="text-decoration: underline;"
+          >
+            Flagrant
+          </a>
+        </p>
+        <p
+          class="made-with-love"
+        >
+          Made with
+           
+          <span
+            aria-label="heart"
+            role="img"
+          >
+            ❤️
+          </span>
+           
+          by WNB.rb community members.
+        </p>
+      </div>
+    </div>
+  </div>
+</footer>
+`;

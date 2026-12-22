@@ -1,0 +1,169 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Home Component matches snapshot 1`] = `
+<div
+  class="mock-shared-layout"
+>
+  <section
+    class="hero-container mt-2rem"
+  >
+    <div
+      class="hero"
+    >
+      <div
+        class="splash-background"
+      >
+        <div
+          class="mock-splash-background"
+        >
+          Splash
+        </div>
+      </div>
+      <div
+        class="page-title"
+      >
+        <img
+          alt="Logo"
+          class="new-logo"
+          src="test-file-stub"
+        />
+        <div
+          class="title-container"
+        >
+          <h1
+            alt="Women and Non-Binary Rubyists"
+            class="title-text"
+          >
+            WNB.rb
+          </h1>
+          <p
+            class="mt-8 font-syne text-base font-semibold"
+          >
+            A virtual community for women & non-binary Rubyists.
+          </p>
+          <a
+            href="/join-us"
+          >
+            <button
+              class="button mt-3  font-bold primary false"
+            >
+              Join WNB.rb
+            </button>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div
+    class="info"
+  >
+    <section
+      class="info-layout"
+    >
+      <img
+        alt="horizontal line"
+        class="line"
+        src="test-file-stub"
+      />
+      <div
+        class="info-card-section layout "
+      >
+        <div
+          class="info-card bg-color-1"
+        >
+          <h2
+            class="text-xl font-bold font-syne"
+          >
+            Join our welcoming community
+          </h2>
+          <div
+            class="font-noto text-base"
+          >
+            <div
+              class="mock-join-community"
+            />
+          </div>
+        </div>
+        <div
+          class="info-card bg-color-3"
+        >
+          <h2
+            class="text-xl font-bold font-syne"
+          >
+            Give support, and get it in return
+          </h2>
+          <div
+            class="font-noto text-base"
+          >
+            <div
+              class="mock-give-support"
+            />
+          </div>
+        </div>
+        <div
+          class="info-card bg-color-2"
+        >
+          <h2
+            class="text-xl font-bold font-syne"
+          >
+            Exceed your professional goals
+          </h2>
+          <div
+            class="font-noto text-base"
+          >
+            <div
+              class="mock-exceed-goals"
+            />
+          </div>
+        </div>
+        <div
+          class="info-card "
+        >
+          <img
+            alt="Card 4"
+            class="info-card-image "
+            src="test-file-stub"
+          />
+        </div>
+        <div
+          class="info-card "
+        >
+          <img
+            alt="Card 5"
+            class="info-card-image "
+            src="test-file-stub"
+          />
+        </div>
+      </div>
+    </section>
+    <img
+      alt="horizontal line"
+      class="line2"
+      src="test-file-stub"
+    />
+  </div>
+  <section
+    class="meetspeak"
+  >
+    <div
+      class="mock-meet-speak"
+    >
+      MeetSpeak
+    </div>
+  </section>
+  <section>
+    <div
+      class="mock-hire"
+    >
+      Hire
+    </div>
+  </section>
+  <section>
+    <div
+      class="mock-thankyou"
+    >
+      Thankyou
+    </div>
+  </section>
+</div>
+`;
