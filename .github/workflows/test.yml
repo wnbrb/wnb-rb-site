@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     services:
       postgres:
-        image: postgres:14
+        image: postgres:19
         # The postgres container requires the postgres user to be setup with a password in order to start it due to security
         # reasons
         env:
@@ -29,7 +29,7 @@ jobs:
           ruby-version: ${{ matrix.ruby }}
           bundler-cache: true
       - name: Install Bundler
-        run: gem install bundler:2.5.18
+        run: gem install bundler:2.7.2
       - name: Run yarn commands
         run: |
           yarn install
