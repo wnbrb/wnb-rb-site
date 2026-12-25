@@ -101,19 +101,31 @@ RSpec.describe Api::EventsController, type: :controller do
   end
 
   describe 'GET #upcoming' do
-    before do
-      august_meetup =
-        create(:event, title: 'August Meetup', date: DateTime.new(2022, 8, 31, 16).utc)
-      create(:event, title: 'September Meetup', date: DateTime.new(2022, 9, 25, 16).utc)
-      Panel.create(title: 'Future Panel', location: 'Denver, Colorado', date: DateTime.now - 1.week)
+    let(:calendar_events) do
+      [
+        {
+          id: 'gcal-1',
+          title: 'August Meetup',
+          date: DateTime.new(2022, 8, 31, 16).utc.iso8601,
+          description: 'From calendar',
+          location: 'Zoom',
+          speakers: [],
+          talks: [],
+        },
+        {
+          id: 'gcal-2',
+          title: 'September Meetup',
+          date: DateTime.new(2022, 9, 25, 16).utc.iso8601,
+          description: 'From calendar',
+          location: 'Zoom',
+          speakers: [],
+          talks: [],
+        },
+      ]
+    end
 
-      speaker = create(:speaker, name: 'Speaker Name')
-      Talk.create(
-        event: august_meetup,
-        speaker: speaker,
-        talk_title: 'Some talk title',
-        talk_description: 'Lorem Ipsum',
-      )
+    before do
+      allow(GoogleCalendarService).to receive(:upcoming).and_return(calendar_events)
     end
 
     it 'correctly gets upcoming events' do
@@ -127,20 +139,62 @@ RSpec.describe Api::EventsController, type: :controller do
     it 'renders events by year and month' do
       get :upcoming
       body = JSON.parse(response.body)
-      august_meetup = body['data']['2022']['August'].first
-      expect(august_meetup['title']).to eq('August Meetup')
 
-      september_meetup = body['data']['2022']['September'].first
-      expect(september_meetup['title']).to eq('September Meetup')
+      expect(body['data']['2022']['August'].first['title']).to eq('August Meetup')
+      expect(body['data']['2022']['September'].first['title']).to eq('September Meetup')
     end
 
-    it 'includes speaker data' do
+    it 'includes speaker data from the calendar' do
+      allow(GoogleCalendarService).to receive(:upcoming).and_return(
+        [
+          calendar_events.first.merge(
+            speakers: [{ name: 'Speaker Name', tagline: 'From calendar' }],
+          ),
+        ],
+      )
+
       get :upcoming
       body = JSON.parse(response.body)
+      speaker = body['data']['2022']['August'].first['speakers'].first
 
-      august_meetup = body['data']['2022']['August'].first
-      expect(august_meetup['speakers'].first['name']).to eq('Speaker Name')
-      expect(august_meetup['speakers'].first['links']).to eq({})
+      expect(speaker['name']).to eq('Speaker Name')
+      expect(speaker['tagline']).to eq('From calendar')
+    end
+
+    it 'does not include events from the database' do
+      create(:event, title: 'Database Meetup', date: DateTime.new(2022, 8, 31, 16).utc)
+      allow(GoogleCalendarService).to receive(:upcoming).and_return([])
+
+      get :upcoming
+
+      expect(response).to have_http_status(404)
+      expect(JSON.parse(response.body)['data']).to eq('No events found')
+    end
+
+    it 'matches google calendar speakers with registered speakers' do
+      speaker =
+        create(:speaker, name: 'Calendar Speaker', image_url: 'https://example.com/avatar.jpg')
+      allow(GoogleCalendarService).to receive(:upcoming).and_return(
+        [
+          {
+            id: 'gcal-3',
+            title: 'Calendar Talk',
+            date: DateTime.new(2022, 10, 2, 16).utc.iso8601,
+            description: 'From calendar',
+            location: 'Zoom',
+            speakers: [{ name: 'calendar speaker', tagline: 'From calendar' }],
+            talks: [{ talk_title: 'Custom Rails Generators' }],
+          },
+        ],
+      )
+
+      get :upcoming
+      body = JSON.parse(response.body)
+      event = body['data']['2022']['October'].first
+
+      expect(event['speakers'].first['id']).to eq(speaker.id)
+      expect(event['speakers'].first['image_url']).to eq('https://example.com/avatar.jpg')
+      expect(event['talks'].first['talk_title']).to eq('Custom Rails Generators')
     end
   end
 end

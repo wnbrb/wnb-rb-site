@@ -6,6 +6,15 @@ export const getPastMeetups = async () => {
     return json.data;
 };
 
+export const getUpcomingMeetups = async () => {
+    const result = await fetch(`${API_ROOT}/events/upcoming`);
+    const json = await result.json();
+    if (!result.ok || !json.data || typeof json.data === 'string') {
+        return {};
+    }
+    return json.data;
+};
+
 export const submitLeadForm = async (info) => {
     const csrf = document.querySelector("meta[name='csrf-token']")?.getAttribute('content');
     const resp = await fetch(`${API_ROOT}/register-user`, {

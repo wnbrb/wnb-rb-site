@@ -42,7 +42,7 @@
 .page-title-calendar {
     display: flex;
     flex-direction: column;
-    padding: 3rem 1rem;
+    padding: 1rem;
     justify-content: left;
     align-items: flex-start;
     margin-left: auto;
@@ -51,6 +51,15 @@
     width: 90%;
     @apply md:px-[3rem];
 }
+
+.past-events-title {
+    margin: auto;
+    display: flex;
+    justify-content: flex-start;
+    width: 83%;
+    padding: 1rem 0 0.5rem;
+}
+
 .btn-navigation {
     display: flex;
     justify-content: center;

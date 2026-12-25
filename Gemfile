@@ -35,6 +35,7 @@ gem 'truncate_html', '~> 0.9.3'
 
 # quickly call web links
 gem 'httparty', '~> 0.24.0'
+gem 'icalendar', '~> 2.14'
 
 # pagination
 gem 'pagy', '~> 6.2'

@@ -2,6 +2,8 @@
 
 module Api
   class EventsController < ApplicationController
+    include GoogleCalendarEventHelpers
+
     def past
       events =
         Event.includes(:talks, :speakers).where('date < ?', DateTime.current).order(date: :desc)
@@ -26,17 +28,17 @@ module Api
     end
 
     def upcoming
-      events =
-        Event.includes(:talks, :speakers).where('date > ?', DateTime.current).order(date: :asc)
-      events_by_date =
-        events
-          .group_by { |event| event.date.year }
-          .transform_values do |events_by_year|
-            events_by_year.group_by { |event| event.date.strftime('%B') }
-          end
+      google_events = GoogleCalendarService.upcoming.map { |event| enrich_with_speakers(event) }
 
-      if events.present?
-        render status: 200, json: { data: events_by_date.as_json(include: :speakers) }
+      merged = google_events
+        .map(&:deep_stringify_keys)
+        .sort_by { |e| e['date'].to_s }
+        .uniq { |e| [e['title'], e['date'].to_s[0, 16]] }
+
+      events_by_date = group_events_by_date(merged)
+
+      if merged.present?
+        render status: 200, json: { data: events_by_date }
       else
         render status: 404, json: { data: 'No events found' }
       end

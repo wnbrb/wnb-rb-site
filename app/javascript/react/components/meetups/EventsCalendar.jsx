@@ -2,24 +2,33 @@ import React, { useRef, useState, useEffect } from 'react';
 import FullCalendar from '@fullcalendar/react';
 import dayGridPlugin from '@fullcalendar/daygrid';
 import interactionPlugin from '@fullcalendar/interaction';
-import { getPastMeetups } from '../../datasources';
+import { getPastMeetups, getUpcomingMeetups } from '../../datasources';
 import '../../stylesheets/events-calendar';
 import Button from '../Button';
 import '../../stylesheets/button';
+import UpcomingEvents from './UpcomingEvents';
+
+const normalize = (data) =>
+    data
+        ? Object.entries(data)
+              .flatMap(([, meetupsByMonth]) => Object.values(meetupsByMonth).flat())
+              .sort((a, b) => new Date(a.date) - new Date(b.date))
+        : [];
 
 const EventsCalendar = () => {
     const [meetups, setMeetups] = useState([]);
+    const [upcoming, setUpcoming] = useState([]);
     const [loading, setLoading] = useState(true);
     const calendarRef = useRef(null);
     useEffect(() => {
         const fetchData = async () => {
-            const data = await getPastMeetups();
+            const [pastData, upcomingData] = await Promise.all([
+                getPastMeetups(),
+                getUpcomingMeetups(),
+            ]);
 
-            const flattenedMeetups = Object.entries(data)
-                .flatMap(([, meetupsByMonth]) => Object.values(meetupsByMonth).flat())
-                .sort((a, b) => new Date(b.date) - new Date(a.date));
-
-            setMeetups(flattenedMeetups);
+            setMeetups(normalize(pastData).sort((a, b) => new Date(b.date) - new Date(a.date)));
+            setUpcoming(normalize(upcomingData));
             setLoading(false);
         };
 
@@ -63,13 +72,24 @@ const EventsCalendar = () => {
     return (
         <div className="events-calendar-container">
             <div className="page-title-calendar">
-                <h1 className="font-syne text-3xl text-wnbrb-blue-navy font-bold mb-2">
-                    Upcoming Events
-                </h1>
+                <h1 className="font-syne text-3xl text-wnbrb-blue-navy font-bold mb-2">Events</h1>
                 <p className="text-wnbrb-blue-navy">
                     <a href="/join-us">Register </a>to stay updated with upcoming events and be sent
                     meeting invitations.
                 </p>
+            </div>
+
+            <div className="page-title-calendar no-top-padding">
+                <h1 className="font-syne text-2xl text-wnbrb-blue-navy font-bold mb-2">
+                    Upcoming Events
+                </h1>
+                <UpcomingEvents events={upcoming} loading={loading} />
+            </div>
+
+            <div className="past-events-title">
+                <h1 className="font-syne text-2xl text-wnbrb-blue-navy font-bold mb-2">
+                    Past Events
+                </h1>
             </div>
 
             <div className="calendar-section">
