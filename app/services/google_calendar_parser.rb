@@ -29,11 +29,15 @@ class GoogleCalendarParser
       date: date,
       end_date: format_date(event.dtend),
       url: extract_meet_url(event.url, description, event.location),
-      speakers: speaker_name.blank? ? [] : [{
+      speakers: if speaker_name.blank?
+  []
+else
+  [{
         name: speaker_name,
         tagline: speaker_tagline,
         image_url: speaker_image_url 
-      }],
+      }]
+end,
       talks: talk_title.blank? ? [] : [{ talk_title: talk_title }],
     }
   end
