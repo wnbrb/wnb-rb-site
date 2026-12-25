@@ -170,6 +170,11 @@ GEM
       multi_xml (>= 0.5.2)
     i18n (1.14.8)
       concurrent-ruby (~> 1.0)
+    icalendar (2.14.0)
+      base64
+      ice_cube (~> 0.16)
+      logger
+    ice_cube (0.18.0)
     io-console (0.8.2)
     irb (1.18.0)
       pp (>= 0.6.0)
@@ -455,6 +460,7 @@ DEPENDENCIES
   factory_bot_rails (~> 6.4.3)
   faker (~> 2.23.0)
   httparty (~> 0.24.0)
+  icalendar (~> 2.14)
   jbuilder (~> 2.11.5)
   jsbundling-rails (~> 1.1)
   launchy (~> 3.0.1)
