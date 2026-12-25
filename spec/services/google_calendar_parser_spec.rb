@@ -12,7 +12,7 @@ RSpec.describe GoogleCalendarParser do
         DTSTART:20990115T180000Z
         DTEND:20990115T190000Z
         SUMMARY:WNB.rb Meetup
-        DESCRIPTION:Title: Custom Rails Generators<br>speaker:   <b>Rachael Wright-Munn</b><br><b>tagline: </b><i>  Software Engineer</i><br>Join with Google Meet: https://meet.google.com/moq-tprz-xnu<br>Learn more about Meet at: https://support.google.com/a/users/answer/9282720
+        DESCRIPTION:Title: Custom Rails Generators<br>speaker:   <b>Jane Doe</b><br><b>tagline: </b><i>  Software Engineer</i><br>Join with Google Meet: https://meet.google.com/moq-tprz-xnu<br>Learn more about Meet at: https://support.google.com/a/users/answer/9282720
         LOCATION:Zoom
         END:VEVENT
         END:VCALENDAR
@@ -48,8 +48,9 @@ RSpec.describe GoogleCalendarParser do
       expect(event[:speakers]).to eq(
         [
           {
-            name: 'Rachael Wright-Munn',
+            name: 'Jane Doe',
             tagline: 'Software Engineer',
+            image_url: nil,
           },
         ],
       )
@@ -58,7 +59,7 @@ RSpec.describe GoogleCalendarParser do
     it 'parses binary encoded bodies' do
       event = described_class.new.parse(body.dup.force_encoding(Encoding::BINARY)).first
 
-      expect(event[:speakers].first[:name]).to eq('Rachael Wright-Munn')
+      expect(event[:speakers].first[:name]).to eq('Jane Doe')
     end
 
     it 'unfolds folded lines' do
@@ -125,7 +126,15 @@ RSpec.describe GoogleCalendarParser do
 
       expect(event[:title]).to eq('WNB.rb & Friends')
       expect(event[:talks]).to eq([{ talk_title: 'Rails & Ruby' }])
-      expect(event[:speakers]).to eq([{ name: 'Jane & Co', tagline: 'Engineer & Author' }])
+      expect(event[:speakers]).to eq(
+        [
+          {
+            name: 'Jane & Co',
+            tagline: 'Engineer & Author',
+            image_url: nil,
+          },
+        ],
+      )
     end
 
     it 'unescapes ICS text in descriptions' do
