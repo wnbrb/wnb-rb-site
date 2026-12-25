@@ -8,12 +8,17 @@ const EventCard = ({ event }) => {
         <div className="flex flex-col justify-between gap-4 h-full">
             <div className="flex flex-col gap-2">
                 <div className="flex justify-between items-center">
-                <p className="text-sm font-medium text-black">{new Date(date).toLocaleDateString()}</p>
-                <p className="text-sm font-medium text-black">Time : {new Date(date).toLocaleTimeString([], {
-                    hour: '2-digit',
-                    minute: '2-digit',
-                    hour12: true,
-                   })}</p>
+                    <p className="text-sm font-medium text-black">
+                        {new Date(date).toLocaleDateString()}
+                    </p>
+                    <p className="text-sm font-medium text-black">
+                        Time :{' '}
+                        {new Date(date).toLocaleTimeString([], {
+                            hour: '2-digit',
+                            minute: '2-digit',
+                            hour12: true,
+                        })}
+                    </p>
                 </div>
                 <h3>{title}</h3>
                 {talks.length > 0 && (

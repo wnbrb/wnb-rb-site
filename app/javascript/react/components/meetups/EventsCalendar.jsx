@@ -72,31 +72,27 @@ const EventsCalendar = () => {
     return (
         <div className="events-calendar-container">
             <div className="page-title-calendar">
-                <h1 className="font-syne text-3xl text-wnbrb-blue-navy font-bold mb-2">
-                     Events
-                </h1>
+                <h1 className="font-syne text-3xl text-wnbrb-blue-navy font-bold mb-2">Events</h1>
                 <p className="text-wnbrb-blue-navy">
                     <a href="/join-us">Register </a>to stay updated with upcoming events and be sent
                     meeting invitations.
-                </p>             
+                </p>
             </div>
 
-           <div className="page-title-calendar no-top-padding">
+            <div className="page-title-calendar no-top-padding">
                 <h1 className="font-syne text-2xl text-wnbrb-blue-navy font-bold mb-2">
-                     Upcoming Events
+                    Upcoming Events
                 </h1>
-                    <UpcomingEvents events={upcoming} loading={loading} />
+                <UpcomingEvents events={upcoming} loading={loading} />
             </div>
-
 
             <div className="past-events-title">
-              <h1 className="font-syne text-2xl text-wnbrb-blue-navy font-bold mb-2">
-                Past Events
-              </h1>
+                <h1 className="font-syne text-2xl text-wnbrb-blue-navy font-bold mb-2">
+                    Past Events
+                </h1>
             </div>
-          
 
-            <div className="calendar-section">             
+            <div className="calendar-section">
                 <div className="fc-direction-ltr">
                     <FullCalendar
                         ref={calendarRef}
