@@ -66,7 +66,7 @@ group :development, :test do
 end
 
 group :development do
-  gem 'debug', '~> 1.9.1'
+  gem 'debug', '~> 1.11.2'
   gem 'dotenv-rails'
   gem 'listen', '~> 3.3'
   gem 'prettier', '~> 2.0'
