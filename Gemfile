@@ -9,7 +9,7 @@ gem 'devise', '~>5.0.4'
 
 gem 'jbuilder', '~> 2.11.5'
 gem 'pg', '~> 1.5'
-gem 'puma', '~> 7.2.1'
+gem 'puma', '~> 7.2.3'
 gem 'rails', '~> 7.1.5.2'
 
 # Use Sass to process CSS
